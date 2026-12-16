@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Universo Literário — Podcast</title>
+  <meta name="description" content="Um minipodcast sobre literatura e cultura em pílulas de poucos minutos.">
+  <link rel="alternate" type="application/rss+xml" title="Universo Literário RSS" href="feed.xml">
+  <style>
+    :root{color-scheme:light;--ink:#1f2032;--muted:#666879;--paper:#f7f5f1;--accent:#6d4dc3;--card:#fff}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}header,main,footer{width:min(920px,calc(100% - 32px));margin-inline:auto}header{padding:52px 0 32px;display:flex;gap:28px;align-items:center}header img{width:clamp(120px,24vw,190px);height:auto;border-radius:18px;box-shadow:0 10px 35px #211b391a}h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.05;margin:0 0 12px}p{margin:.4rem 0;color:var(--muted)}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.pill{padding:9px 13px;border:1px solid #d9d4e5;border-radius:999px;text-decoration:none;background:white;color:var(--accent);font-weight:600}main h2{margin:18px 0}.episode{padding:22px;margin:14px 0;background:var(--card);border:1px solid #ebe8e2;border-radius:14px;scroll-margin-top:16px}.episode h3{margin:0 0 6px;font-size:1.15rem}.episode time{font-size:.86rem;color:var(--muted)}.episode audio{width:100%;margin-top:14px}.notice{padding:14px 16px;border-left:4px solid var(--accent);background:#eee9f8;border-radius:6px;color:var(--ink)}footer{padding:30px 0 48px;font-size:.9rem}@media(max-width:560px){header{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header><img src="images/cover.jpg" alt="Capa do podcast Universo Literário"><div><h1>Universo Literário</h1><p>Literatura e cultura em pílulas de poucos minutos.</p><p>Por Edkallenn Lima</p><div class="links"><a class="pill" href="feed.xml">Assinar RSS</a><a class="pill" href="https://open.spotify.com/episode/03rsKREzZt0bp32mw6cxhP">Ouvir no Spotify</a></div></div></header>
+  <main><p class="notice">Arquivo histórico do podcast, com episódios publicados entre 2019 e 2022. Uma nova fase será anunciada separadamente.</p><h2>Episódios</h2><div id="episodes" aria-live="polite">Carregando episódios…</div></main>
+  <footer>Universo Literário · Feed RSS independente da plataforma de hospedagem.</footer>
+  <script>
+  fetch('episodes.json').then(r=>{if(!r.ok)throw new Error('Falha ao carregar o catálogo');return r.json()}).then(items=>{const host=document.querySelector('#episodes');host.replaceChildren();for(const item of items){const article=document.createElement('article');article.className='episode';article.id=item.guid;const title=document.createElement('h3');title.textContent=item.title;const time=document.createElement('time');time.textContent=new Date(item.published).toLocaleDateString('pt-BR',{timeZone:'UTC'});const audio=document.createElement('audio');audio.controls=true;audio.preload='none';audio.src=item.audio;article.append(title,time,audio);host.append(article)}}).catch(e=>{document.querySelector('#episodes').textContent=e.message});
+  </script>
+</body>
+</html>
