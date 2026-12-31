@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <atom:link href="https://ed1rac.github.io/universo-literario/feed.xml" rel="self" type="application/rss+xml" />
@@ -10,7 +10,7 @@
     <description><![CDATA[Um minipodcast sobre literatura e cultura em pílulas de 5 minutos sobre a cultura, suas curiosidades e seu impacto em nosso cotidiano.
 Baseado na minha coluna semanal da CBN Amazônia 98.5 MHz que vai ao ar todas às segundas e terças-feiras.]]></description>
     <pubDate>Mon, 28 Dec 2026 23:24:00 -0300</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 23:24:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:30:00 -0300</lastBuildDate>
     <generator>Megafono Feed v2.0.0</generator>
     <language>pt</language>
     <managingEditor>edkallenn@gmail.com (Edkallenn)</managingEditor>
@@ -35,6 +35,150 @@ Baseado na minha coluna semanal da CBN Amazônia 98.5 MHz que vai ao ar todas à
     </itunes:category>
     <itunes:category text="Society &amp; Culture" />
     <itunes:category text="TV &amp; Film" />
+    <item>
+      <title>A Literatura da Culpa</title>
+      <link>https://open.spotify.com/episode/1lwBV7q3ekbhbHewFPZxTi</link>
+      <guid isPermaLink="false">1lwBV7q3ekbhbHewFPZxTi</guid>
+      <pubDate>Wed, 30 Dec 2026 09:30:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, percorro histórias marcadas pela culpa: suas origens, seus silêncios e as escolhas que ela transforma. Uma conversa sobre personagens e leitores diante do peso da consciência.</description>
+      <summary>Neste episódio, eu, ED, percorro histórias marcadas pela culpa: suas origens, seus silêncios e as escolhas que ela transforma. Uma conversa sobre personagens e leitores diante do peso da consciência.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-05-a-literatura-da-culpa.mp3" length="4583815" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/05-a-literatura-da-culpa.png" />
+      <itunes:duration>00:04:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>A Literatura dos Invisíveis</title>
+      <link>https://open.spotify.com/episode/0OBsyVumi6TrhdB938KB37</link>
+      <guid isPermaLink="false">0OBsyVumi6TrhdB938KB37</guid>
+      <pubDate>Wed, 30 Dec 2026 15:15:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, volto o olhar para quem tantas vezes permanece à margem. A literatura dá presença, voz e complexidade a vidas que o mundo costuma não enxergar.</description>
+      <summary>Neste episódio, eu, ED, volto o olhar para quem tantas vezes permanece à margem. A literatura dá presença, voz e complexidade a vidas que o mundo costuma não enxergar.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-06-a-literatura-dos-invisiveis.mp3" length="5603635" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/06-a-literatura-dos-invisiveis.png" />
+      <itunes:duration>00:05:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>A Noite na Literatura</title>
+      <link>https://open.spotify.com/episode/5gi3ATVCu5qICFxZ8fVOzq</link>
+      <guid isPermaLink="false">5gi3ATVCu5qICFxZ8fVOzq</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, percorro a noite como cenário e personagem da literatura. Entre sombras, silêncio, medo e descoberta, observo o que as histórias revelam quando o dia termina.</description>
+      <summary>Neste episódio, eu, ED, percorro a noite como cenário e personagem da literatura. Entre sombras, silêncio, medo e descoberta, observo o que as histórias revelam quando o dia termina.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-31-07-a-noite-na-literatura.mp3" length="5239175" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/07-a-noite-na-literatura.png" />
+      <itunes:duration>00:05:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>A Literatura dos Amores Impossíveis</title>
+      <link>https://open.spotify.com/episode/0ae3Hu8iKMpSwbUhXDDJtD</link>
+      <guid isPermaLink="false">0ae3Hu8iKMpSwbUhXDDJtD</guid>
+      <pubDate>Wed, 30 Dec 2026 15:30:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, percorro os amores que encontram barreiras, desencontros e impossibilidades. Nas páginas, desejo e distância se tornam maneiras de compreender os limites e a força do afeto.</description>
+      <summary>Neste episódio, eu, ED, percorro os amores que encontram barreiras, desencontros e impossibilidades. Nas páginas, desejo e distância se tornam maneiras de compreender os limites e a força do afeto.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-08-amores-impossiveis.mp3" length="4698336" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/08-amores-impossiveis.png" />
+      <itunes:duration>00:04:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Conan Doyle e Rubem Fonseca</title>
+      <link>https://open.spotify.com/episode/7xFq2lFMlrQbROh6hQ5DLg</link>
+      <guid isPermaLink="false">7xFq2lFMlrQbROh6hQ5DLg</guid>
+      <pubDate>Wed, 30 Dec 2026 20:00:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, aproximo Conan Doyle e Rubem Fonseca para conversar sobre investigação, crime e literatura. Dois olhares marcantes sobre mistério, violência e as pistas que revelam a natureza humana.</description>
+      <summary>Neste episódio, eu, ED, aproximo Conan Doyle e Rubem Fonseca para conversar sobre investigação, crime e literatura. Dois olhares marcantes sobre mistério, violência e as pistas que revelam a natureza humana.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-09-conan-doyle-rubem-fonseca.mp3" length="6095155" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/09-conan-doyle-rubem-fonseca.png" />
+      <itunes:duration>00:06:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Festas Juninas e a Literatura</title>
+      <link>https://open.spotify.com/episode/0CrFezx2WLErwVBFa6erNG</link>
+      <guid isPermaLink="false">0CrFezx2WLErwVBFa6erNG</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, encontro a literatura no calor das festas juninas. Entre fogueiras, bandeirinhas e tradições do interior, converso sobre como a cultura popular transforma encontros e memórias em histórias.</description>
+      <summary>Neste episódio, eu, ED, encontro a literatura no calor das festas juninas. Entre fogueiras, bandeirinhas e tradições do interior, converso sobre como a cultura popular transforma encontros e memórias em histórias.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-10-festas-juninas.mp3" length="3811008" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/10-festas-juninas.png" />
+      <itunes:duration>00:03:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Futebol, o Mais Literário dos Esportes</title>
+      <link>https://open.spotify.com/episode/7DaW9tNw6ikApybNzvQfIz</link>
+      <guid isPermaLink="false">7DaW9tNw6ikApybNzvQfIz</guid>
+      <pubDate>Wed, 30 Dec 2026 20:15:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, olho para o futebol como matéria de histórias: seus personagens, seus dramas, suas viradas e a linguagem das arquibancadas. Um esporte que também se lê e se narra.</description>
+      <summary>Neste episódio, eu, ED, olho para o futebol como matéria de histórias: seus personagens, seus dramas, suas viradas e a linguagem das arquibancadas. Um esporte que também se lê e se narra.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-11-futebol-literario.mp3" length="4700008" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/11-futebol-literario.png" />
+      <itunes:duration>00:04:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Lima Barreto</title>
+      <link>https://open.spotify.com/episode/35vNBLxnkWClNZBaNkl7Ln</link>
+      <guid isPermaLink="false">35vNBLxnkWClNZBaNkl7Ln</guid>
+      <pubDate>Wed, 30 Dec 2026 20:30:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, volto à obra de Lima Barreto e à força crítica de sua escrita. Uma conversa sobre cidade, desigualdade, identidade e um autor que observou o Brasil com lucidez e coragem.</description>
+      <summary>Neste episódio, eu, ED, volto à obra de Lima Barreto e à força crítica de sua escrita. Uma conversa sobre cidade, desigualdade, identidade e um autor que observou o Brasil com lucidez e coragem.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-12-lima-barreto.mp3" length="4875968" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/12-lima-barreto.png" />
+      <itunes:duration>00:05:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>A Literatura da Generosidade</title>
+      <link>https://open.spotify.com/episode/4MBJoQlf5Jj5FfUwAfnQLf</link>
+      <guid isPermaLink="false">4MBJoQlf5Jj5FfUwAfnQLf</guid>
+      <pubDate>Thu, 31 Dec 2026 09:30:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, converso sobre a generosidade na literatura e sobre os gestos que aproximam pessoas. Uma reflexão atravessada pelo espírito natalino, pela empatia e pelo cuidado.</description>
+      <summary>Neste episódio, eu, ED, converso sobre a generosidade na literatura e sobre os gestos que aproximam pessoas. Uma reflexão atravessada pelo espírito natalino, pela empatia e pelo cuidado.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-31-13-literatura-da-generosidade.mp3" length="6136115" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/13-literatura-da-generosidade.png" />
+      <itunes:duration>00:06:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Quando a Urna se Fecha, o Pensamento Continua</title>
+      <link>https://open.spotify.com/episode/4rKIxVd1RTtwHDFzRNJv48</link>
+      <guid isPermaLink="false">4rKIxVd1RTtwHDFzRNJv48</guid>
+      <pubDate>Wed, 30 Dec 2026 09:15:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, reflito sobre o que permanece depois que a urna se fecha. Um encontro com a não ficção, a cidadania e as ideias que continuam a nos provocar para além do momento do voto.</description>
+      <summary>Neste episódio, eu, ED, reflito sobre o que permanece depois que a urna se fecha. Um encontro com a não ficção, a cidadania e as ideias que continuam a nos provocar para além do momento do voto.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-14-quando-a-urna-se-fecha.mp3" length="6630561" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/14-quando-a-urna-se-fecha.png" />
+      <itunes:duration>00:06:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Thomas Mann e A Montanha Mágica</title>
+      <link>https://open.spotify.com/episode/5p7DEJPH5NVBYOeFUve2sF</link>
+      <guid isPermaLink="false">5p7DEJPH5NVBYOeFUve2sF</guid>
+      <pubDate>Thu, 31 Dec 2026 09:15:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, subo a Montanha Mágica de Thomas Mann para pensar sobre o tempo, a doença, as ideias e a vida em sociedade. Um convite a explorar um dos grandes romances do século XX.</description>
+      <summary>Neste episódio, eu, ED, subo a Montanha Mágica de Thomas Mann para pensar sobre o tempo, a doença, as ideias e a vida em sociedade. Um convite a explorar um dos grandes romances do século XX.</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-31-15-thomas-mann-montanha-magica.mp3" length="6354708" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/15-thomas-mann-montanha-magica.png" />
+      <itunes:duration>00:06:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>A Leitura em um Mundo que Não Para</title>
+      <link>https://open.spotify.com/episode/5foEfbVXbEQf9xvQg5ump8</link>
+      <guid isPermaLink="false">5foEfbVXbEQf9xvQg5ump8</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, penso sobre a leitura em meio à pressa e às distrações de um mundo que não para. Como abrir espaço para os livros, a atenção e o tempo de que uma boa história precisa?</description>
+      <summary>Neste episódio, eu, ED, penso sobre a leitura em meio à pressa e às distrações de um mundo que não para. Como abrir espaço para os livros, a atenção e o tempo de que uma boa história precisa?</summary>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2026-12-30-16-um-mundo-que-nao-para.mp3" length="5760788" type="audio/mpeg" />
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/16-um-mundo-que-nao-para.png" />
+      <itunes:duration>00:05:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Quando os Personagens Voltam para Casa</title>
       <link>https://ed1rac.github.io/universo-literario/#1xNXDeSLcwLBLapiUIQ00O</link>
