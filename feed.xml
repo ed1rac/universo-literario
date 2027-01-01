@@ -10,7 +10,7 @@
     <description><![CDATA[Um minipodcast sobre literatura e cultura em pílulas de 5 minutos sobre a cultura, suas curiosidades e seu impacto em nosso cotidiano.
 Baseado na minha coluna semanal da CBN Amazônia 98.5 MHz que vai ao ar todas às segundas e terças-feiras.]]></description>
     <pubDate>Mon, 28 Dec 2026 23:24:00 -0300</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 09:30:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 -0300</lastBuildDate>
     <generator>Megafono Feed v2.0.0</generator>
     <language>pt</language>
     <managingEditor>edkallenn@gmail.com (Edkallenn)</managingEditor>
@@ -35,6 +35,18 @@ Baseado na minha coluna semanal da CBN Amazônia 98.5 MHz que vai ao ar todas à
     </itunes:category>
     <itunes:category text="Society &amp; Culture" />
     <itunes:category text="TV &amp; Film" />
+    <item>
+      <title>A Literatura das Vidas que o Tempo Não Apaga</title>
+      <link>https://open.spotify.com/episode/469m7wwMGJw6Crbcfqq2QM</link>
+      <guid isPermaLink="false">469m7wwMGJw6Crbcfqq2QM</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 -0300</pubDate>
+      <description>Neste episódio, eu, ED, percorro vidas que o tempo não consegue apagar. A literatura guarda histórias, afetos e experiências que atravessam gerações e continuam presentes em nós.</description>
+      <enclosure url="https://ed1rac.github.io/universo-literario/audio/2027-01-01-17-vidas-que-o-tempo-nao-apaga.mp3" length="6922715" type="audio/mpeg" />
+      <itunes:summary>Neste episódio, eu, ED, percorro vidas que o tempo não consegue apagar. A literatura guarda histórias, afetos e experiências que atravessam gerações e continuam presentes em nós.</itunes:summary>
+      <itunes:image href="https://ed1rac.github.io/universo-literario/images/episodes/17-vidas-que-o-tempo-nao-apaga.png" />
+      <itunes:duration>00:07:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>A Literatura da Culpa</title>
       <link>https://open.spotify.com/episode/1lwBV7q3ekbhbHewFPZxTi</link>
